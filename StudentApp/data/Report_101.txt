@@ -1,0 +1,15 @@
+===== STUDENT PERFORMANCE REPORT =====
+Student ID: 101
+Student Name: Hello
+
+Subject-wise Marks:
+dbms: 99.0/100
+java: 90.0/100
+maths: 100.0/100
+
+Total Marks: 289.0
+Percentage: 96.33%
+Grade: A+
+Highest Scoring Subject: maths
+Lowest Scoring Subject: java
+======================================
